@@ -60,6 +60,7 @@ function listar() {
                     <td>${s.categoria.nome}</td>
                     <td>${s.descricao}</td>
                     <td>R$ ${s.valor}</td>
+                    <td>${new Date(s.dataSolicitacao).toLocaleDateString('pt-BR')}</td>
                     <td>${s.status}</td>
                     <td>
                         <select id="status-${s.id}">
